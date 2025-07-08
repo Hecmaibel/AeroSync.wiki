@@ -8,7 +8,7 @@ Bienvenidos a la página de mi proyecto de aula
 |-------------------------|-------------------------------       |
 |Lina Caro                |lmarcelacaro@uniandes.edu.co          |
 |Jhenifer Márquez         |jheniferamarquez@uniandes.edu.co      |
-|Hecmaibel Quero          |c.lopezb2@uniandes.edu.co             |
+|Hecmaibel Quero          |hquero@uniandes.edu.co             |
 
 
 ### Feedback semana 5
