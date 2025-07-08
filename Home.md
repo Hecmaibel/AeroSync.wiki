@@ -4,11 +4,13 @@ Bienvenidos a la página de mi proyecto de aula
 ## Proyecto AeroSync
 ### Integrantes
 
-|         NOMBRE          |            CORREO                    |
-|-------------------------|-------------------------------       |
-|Lina Caro                |lmarcelacaro@uniandes.edu.co          |
-|Jhenifer Márquez         |jheniferamarquez@uniandes.edu.co      |
-|Hecmaibel Quero          |hquero@uniandes.edu.co             |
+|         NOMBRE          |            CORREO                    |       NOMBRE                  |            
+|-------------------------|-------------------------------       |-------------------------------|
+|Lina Caro                |lmarcelacaro@uniandes.edu.co          | Scrum Master                  |
+|Jhenifer Márquez         |jheniferamarquez@uniandes.edu.co      | Developer                     |
+|Hecmaibel Quero          |hquero@uniandes.edu.co                | Developer                     |
+
+
 
 
 ### Feedback semana 5
