@@ -1,1 +1,0 @@
-![Mi horario](./imagenes/horario.png)
