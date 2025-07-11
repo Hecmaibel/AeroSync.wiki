@@ -1,1 +1,1 @@
-![Mi horario](https://github.com/Hecmaibel/AeroSync/blob/main/imagenes%20git/Digrama%20de%20clase%20AeroSync.png)
+![Mi horario](https://github.com/Hecmaibel/AeroSync/blob/main/imagenes%20git/DiagramaUML.png)
