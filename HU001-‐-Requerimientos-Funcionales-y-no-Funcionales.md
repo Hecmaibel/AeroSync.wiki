@@ -23,7 +23,12 @@ Solo debe habilitarse si la verificación ha sido exitosa (estado "Correcto").
 
 Al hacer clic, el sistema debe permitir el acceso o continuar al siguiente módulo.
 
+
+
+
 **Requerimientos No Funcionales**
+
+
 **Usabilidad:**
 
 La interfaz debe ser intuitiva y fácil de usar para usuarios sin experiencia técnica.
