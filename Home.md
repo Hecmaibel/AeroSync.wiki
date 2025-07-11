@@ -6,9 +6,9 @@ Bienvenidos a la página de mi proyecto de aula
 
 |         NOMBRE          |            CORREO                    |       NOMBRE                  |            
 |-------------------------|-------------------------------       |-------------------------------|
-|Lina Caro                |lmarcelacaro@uniandes.edu.co          | Scrum Master                  |
-|Jhenifer Márquez         |jheniferamarquez@uniandes.edu.co      | Developer                     |
-|Hecmaibel Quero          |hquero@uniandes.edu.co                | Developer                     |
+|Lina Caro                |lmarcelacaro@unicesar.edu.co          | Scrum Master                  |
+|Jhenifer Márquez         |jheniferamarquez@unicesar.edu.co      | Developer                     |
+|Hecmaibel Quero          |hquero@unicesar.edu.co                | Developer                     |
 
 
 
