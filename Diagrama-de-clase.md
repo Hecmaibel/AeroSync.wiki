@@ -1,1 +1,0 @@
-A Continuación se muestra el diagrama de clase
